@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, Arial;
+  background: #f4f6f8;
+  color: #111;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.logo img {
+  width: 28px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+}
+
+/* APP */
+.app {
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 40px;
+}
+
+.header p {
+  color: #6b7280;
+}
+
+/* IMAGE */
+.banner img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin: 20px 0;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.stat {
+  background: #f9fafb;
+  padding: 10px 14px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 70px;
+}
+
+/* INPUT */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.input-section button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+}
+
+/* FILTERS */
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filters button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: white;
+}
+
+.filters button.active {
+  background: #4f46e5;
+  color: white;
+}
+
+/* TASK */
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border: 1px solid #eee;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.task span {
+  flex: 1;
+}
+
+.task.completed span {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+/* BUTTONS */
+.task button {
+  margin-left: 6px;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.complete-btn { background: #10b981; }
+.edit-btn { background: #f59e0b; }
+.delete-btn { background: #ef4444; }
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #666;
+}
+
+/* DARK MODE */
+body.dark {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+body.dark .app {
+  background: #111827;
+}
+
+body.dark .navbar {
+  background: #111827;
+}
+
+body.dark .task {
+  background: #1f2937;
+}
+
+body.dark .stat {
+  background: #1f2937;
+}
+
+body.dark .task span {
+  color: #e5e7eb;
+}
+
+body.dark input {
+  background: #1f2937;
+  color: white;
+}
+
+.theme-toggle{border:none;height:40px;width:40px;border-radius:50px;background-color:violet;transition:opacity 0.15s;}
+.theme-toggle:hover{opacity:0.7;}
+.theme-toggle:active{opacity:0.4;}
+
+h1{margin-bottom:20px;}
+
+
